@@ -1,0 +1,110 @@
+text,category
+payment failed during checkout,Payment
+money deducted but order not placed,Payment
+unable to complete payment transaction,Payment
+UPI payment stuck on processing,Payment
+credit card declined during purchase,Payment
+double payment deducted from account,Payment
+payment gateway not responding,Payment
+failed to pay using debit card,Payment
+transaction completed but order missing,Payment
+wallet payment unsuccessful,Payment
+payment confirmation not received,Payment
+amount deducted twice for same order,Payment
+unable to process online payment,Payment
+payment page keeps loading,Payment
+error while making payment,Payment
+bank account charged but no receipt generated,Payment
+payment cancelled automatically,Payment
+cannot pay through net banking,Payment
+QR payment failed repeatedly,Payment
+order failed after successful payment,Payment
+unable to login into my account,Login
+password reset link not working,Login
+forgot password email not received,Login
+login page showing error,Login
+account locked after multiple attempts,Login
+cannot access dashboard after login,Login
+invalid credentials error appears,Login
+two-factor authentication failed,Login
+OTP not received during login,Login
+session expired immediately after login,Login
+unable to sign in with Google account,Login
+login button not responding,Login
+username not recognized by system,Login
+app logs out automatically,Login
+cannot login on mobile app,Login
+browser stuck on login screen,Login
+account temporarily disabled,Login
+authentication failed repeatedly,Login
+password update not saving,Login
+unable to access account settings,Login
+refund for cancelled order not received,Refund
+still waiting for refund amount,Refund
+refund status not updated,Refund
+requested refund but no response,Refund
+partial refund received for my order,Refund
+refund taking too much time,Refund
+need refund for duplicate payment,Refund
+refund initiated but amount missing,Refund
+wrong item delivered need refund,Refund
+refund request got rejected unfairly,Refund
+refund not credited to bank account,Refund
+want refund for damaged product,Refund
+refund process stuck on pending,Refund
+unable to track refund request,Refund
+refund amount incorrect,Refund
+cancellation completed but refund pending,Refund
+refund delayed beyond expected date,Refund
+need refund for failed service,Refund
+refund not showing in wallet balance,Refund
+product returned but refund missing,Refund
+website crashing frequently,Technical
+mobile app not loading properly,Technical
+server error displayed on homepage,Technical
+application freezes during use,Technical
+unable to upload files,Technical
+notification feature not working,Technical
+images not loading on website,Technical
+system very slow during peak hours,Technical
+error 500 shown while browsing,Technical
+audio feature not functioning,Technical
+website showing blank screen,Technical
+unable to download invoice PDF,Technical
+chat support window not opening,Technical
+search functionality broken,Technical
+problem connecting to server,Technical
+website layout broken on mobile,Technical
+video playback not working,Technical
+app crashing after latest update,Technical
+technical error while submitting form,Technical
+API response taking too long,Technical
+payment history page not opening,Technical
+account verification failing repeatedly,Technical
+unable to update profile information,Technical
+shopping cart items disappearing,Technical
+email notifications not arriving,Technical
+dashboard statistics incorrect,Technical
+system timeout during checkout,Technical
+website redirects to wrong page,Technical
+unable to save changes in settings,Technical
+app consuming too much memory,Technical
+coupon code not applying correctly,Technical
+slow loading on product pages,Technical
+voice search feature malfunctioning,Technical
+order tracking page unavailable,Technical
+dark mode not working properly,Technical
+system logs me out unexpectedly,Technical
+barcode scanner feature failing,Technical
+error while syncing account data,Technical
+customer details not updating,Technical
+unable to connect payment service,Technical
+checkout button disabled automatically,Technical
+data not syncing across devices,Technical
+frequent crashes while browsing app,Technical
+unable to access support section,Technical
+search results showing incorrect items,Technical
+location services not functioning,Technical
+technical issue after password reset,Technical
+page keeps refreshing automatically,Technical
+application not compatible with browser,Technical
